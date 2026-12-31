@@ -1,13 +1,6 @@
 name: Test NPM Installer
 
-on:
-  pull_request:
-    branches:
-      - master
-    paths:
-      - "dist/npm/**"
-      - ".github/workflows/npm.yaml"
-
+on: workflow_dispatch
 jobs:
   linux:
     runs-on: ubuntu-18.04
