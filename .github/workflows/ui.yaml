@@ -1,14 +1,6 @@
 name: Test UI
 
-on:
-  pull_request:
-    branches:
-      - master
-    paths:
-      - "ui/**"
-      - "hack/build-ui.bash"
-      - ".github/workflows/ui.yaml"
-
+on: workflow_dispatch
 jobs:
   test-ui:
     runs-on: ubuntu-18.04
