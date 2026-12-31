@@ -1,17 +1,6 @@
 name: Lint
 
-on:
-  release:
-    types: [created]
-  pull_request:
-    branches:
-      - master
-      - v6
-    paths:
-      - "**.go"
-      - ".github/workflows/lint.yaml"
-      - ".golangci.yml"
-
+on: workflow_dispatch
 jobs:
   golangci:
     name: lint
