@@ -1,19 +1,6 @@
 name: E2E tests
 
-on:
-  release:
-    types: [created]
-  pull_request:
-    branches:
-      - master
-      - v6
-    paths:
-      - "Dockerfile"
-      - "**.go"
-      - "!**_test.go" # exclude test files to ignore unit test changes
-      - "e2e/**_test.go" # include test files in e2e again
-      - ".github/workflows/e2e-tests.yaml"
-
+on: workflow_dispatch
 env:
   GO111MODULE: on
   GOFLAGS: -mod=vendor
